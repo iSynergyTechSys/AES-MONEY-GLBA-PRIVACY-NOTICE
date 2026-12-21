@@ -75,6 +75,6 @@ Email <support@aesmoney.com> or write to the address above.
 
 **California and Vermont residents:** We will not share information we collect about you with nonaffiliates for their own marketing unless you first give us your permission (opt-in), and we will limit sharing with affiliates as required by state law.
 
-**Nevada residents:** We are providing this notice under Nevada law. You may be placed on our internal do-not-call list by emailing <support@aesmoney.com>. For more information, contact us at <support@aesmoney.com> or the Bureau of Consumer Protection, Office of the Nevada Attorney General, 555 E. Washington Ave., Suite 3900, Las Vegas, NV 89101;
+**Nevada residents:** We are providing this notice under Nevada law. You may be placed on our internal do-not-call list by emailing <support@aesmoney.com>. For more information, contact us at <support@aesmoney.com> or the Bureau of Consumer Protection, Office of the Nevada Attorney General, 555 E. Washington Ave., Suite 3900, Las Vegas, NV 89101; email BCPINFO@ag.state.nv.us.
 
 **Related notices:** [Terms of Use](https://marketplace.aesmoney.com/terms) · [Privacy Policy](https://marketplace.aesmoney.com/privacy) · [Consumer Health Data Privacy Notice](https://marketplace.aesmoney.com/consumer-health-data)
