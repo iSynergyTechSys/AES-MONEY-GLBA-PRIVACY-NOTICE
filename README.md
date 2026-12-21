@@ -1,7 +1,5 @@
 # **AES Money LLC — GLBA Privacy Notice**
 
-_(Note to iSynergy: To be published at <https://marketplace.aesmoney.com/glba-notice>. Follows the federal model privacy form under Regulation P (12 C.F.R. Part 1016).)_
-
 **Effective Date:** December 25, 2026 · **Rev. 12/2026**
 
 ## FACTS: What Does AES Money LLC Do With Your Personal Information?
