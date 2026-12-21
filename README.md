@@ -1,6 +1,6 @@
 # **AES Money LLC — GLBA Privacy Notice**
 
-**Effective Date:** December 25, 2026 **|**  **Version:** v1.0
+**Effective Date:** December 25, 2026 | **Version:** v1.0
 
 ## FACTS: What Does AES Money LLC Do With Your Personal Information?
 
