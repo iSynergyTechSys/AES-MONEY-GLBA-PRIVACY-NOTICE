@@ -79,4 +79,4 @@ Email <support@aesmoney.com> or write to the address above.
 
 **All other information practices** are described in the [AES Money LLC Privacy Policy](https://marketplace.aesmoney.com/privacy).
 
-**Related notices:** [GLBA Privacy Notice](https://marketplace.aesmoney.com/glba-notice) · [Consumer Health Data Privacy Notice](https://marketplace.aesmoney.com/consumer-health-data) · [Terms of Use](https://marketplace.aesmoney.com/terms)
+**Related notices:** [Terms of Use](https://marketplace.aesmoney.com/terms) · [Privacy Policy](https://marketplace.aesmoney.com/privacy) · [Consumer Health Data Privacy Notice](https://marketplace.aesmoney.com/consumer-health-data)
